@@ -302,7 +302,7 @@
             border: 4px solid #ff477e;
             border-radius: 35px;
             padding: 30px;
-            max-width: 650px;
+            max-width: 720px;
             width: 100%;
             box-shadow: 0 0 40px rgba(255, 71, 126, 0.6);
             position: relative;
@@ -331,7 +331,7 @@
             text-shadow: 2px 2px 0px #b31e4d;
         }
 
-        /* 3 Ô VUÔNG CHỨA PHIÊN BẢN */
+        /* CÁC Ô VUÔNG CHỨA PHIÊN BẢN */
         .version-grid {
             display: flex;
             justify-content: center;
@@ -344,7 +344,7 @@
             border: 3px solid #ff758c;
             border-radius: 20px;
             padding: 20px 15px;
-            width: 160px;
+            width: 150px;
             display: flex;
             flex-direction: column;
             align-items: center;
@@ -361,7 +361,7 @@
         }
 
         .version-box-title {
-            font-size: 1.2rem;
+            font-size: 1.15rem;
             color: #fff;
             text-shadow: 1px 1px 0px #b31e4d;
         }
@@ -463,82 +463,33 @@
         </div>
     </div>
 
-    <!-- BẢNG CÁC PHIÊN BẢN (POPUP BẤM VÀO SẼ HIỆN 3 Ô VUÔNG TẢI TRỰC TIẾP) -->
+    <!-- BẢNG CÁC PHIÊN BẢN -->
     <div id="version-modal" class="modal-overlay">
         <div class="modal-card">
             <span class="close-btn" onclick="closeModal()">✕</span>
             <div class="modal-title">✨ CHỌN PHIÊN BẢN BẠN MUỐN TẢI ✨</div>
             
             <div class="version-grid">
-                <!-- Ô vuông 1: v0.1.45a -->
+                <!-- Ô v0.1.45a -->
                 <div class="version-box">
                     <div class="version-box-title">📦 v0.1.45a</div>
                     <a href="https://download1349.mediafire.com/yrsmhrcfnvzgXRDKqjDo9Kz7aeHVfeKs-4tzaDSgyopBF58MZUvgJFamOzQAkHaDudrqd8kO4fx01NoG3KBhjU4KXtmj-HbRQB_65UfE0ZfXMJi5Ou8vLrPq0WCiBHkcqZ_p6TcM7_hXoO1wUyk83bDWIYkNJ4hInTQw_4ls3ogT0Vo/bl2ysaf7r6r495h/Mod+By+Sakura-chan+kawaii%282%29.zip" class="version-box-btn">Tải về</a>
                 </div>
 
-                <!-- Ô vuông 2: v0.1.49 -->
+                <!-- Ô v0.1.47 beta -->
+                <div class="version-box">
+                    <div class="version-box-title">🧪 v0.1.47 beta</div>
+                    <a href="https://download1500.mediafire.com/0lt1ia9g1zdg9SsxY9RDacbDkDUPMExBNN8b0R5I2J8g1r-Fz-a9KMt4tOisubVygzVLf54OiptE726vGe_5e7-qSwQs8Kkn1vbsmU5-kKyzktCt9bB-SXuoWpy6kcT6A-EYGIHYnHeXKPwYUBBbzHuF95ZhKBohbnabfXnQLsty/zhgn90a8mn4g1rt/0.1.47+beta.zip" class="version-box-btn">Tải về</a>
+                </div>
+
+                <!-- Ô v0.1.47 beta Tiếng Việt -->
+                <div class="version-box">
+                    <div class="version-box-title">🇻🇳 v0.1.47 Tiếng Việt</div>
+                    <a href="https://download1523.mediafire.com/f86g6k8xrcdg6WMNcs-zJrlv5zpbQ5B-_L0fAJizGq8fgf8cZPWyerVaMKPkF3WSyV_QC0MqPFfiud6KCpdcMAgTlpSIisZ7owsb43hz48nuA7g4C-Zwgxw-pAjvJ9s_g9lX6EPHQJ-nRJWeKWS2x4m3hksa3NSICuijzkql7KV_/fc2gysqpel6tarq/0.1.47+beta+VietnameseLanguage.zip" class="version-box-btn">Tải về</a>
+                </div>
+
+                <!-- Ô v0.1.49 -->
                 <div class="version-box">
                     <div class="version-box-title">🚀 v0.1.49</div>
                     <a href="https://download1349.mediafire.com/5h62zcsq90gg_dqoR836JqR2dr7o9dhCr2wSKZFsIP0wN95ZOmdUXJ8b59caGCayGh1ic3kMVRAL-g6U1X7byd_dyiFtRbJ1Zhk4iuU08cyDE9vWrAONDu7ELbDdXXaonmBM_A5e_qOdnvQP7O3rUNm8aDvau86RSEAxsa5OMQ7o/3t70wae9hjjziko/Gamemod.zip" class="version-box-btn">Tải về</a>
                 </div>
-
-                <!-- Ô vuông 3: v0.1.49 Tiếng Việt -->
-                <div class="version-box">
-                    <div class="version-box-title">🇻🇳 v0.1.49 Tiếng Việt</div>
-                    <a href="https://download1349.mediafire.com/5h62zcsq90gg_dqoR836JqR2dr7o9dhCr2wSKZFsIP0wN95ZOmdUXJ8b59caGCayGh1ic3kMVRAL-g6U1X7byd_dyiFtRbJ1Zhk4iuU08cyDE9vWrAONDu7ELbDdXXaonmBM_A5e_qOdnvQP7O3rUNm8aDvau86RSEAxsa5OMQ7o/3t70wae9hjjziko/Gamemod.zip" class="version-box-btn">Tải về</a>
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <p class="footer-text">✨ Get ready for a wave of bloody love at school!</p>
-
-    <!-- SCRIPT ĐẾM NGƯỢC ĐÚNG 1 LẦN TỚI 9H30 SÁNG CHỦ NHẬT TUẦN SAU (13/12/2026) -->
-    <script>
-        // Mốc cố định: 09:30:00 sáng ngày 13/12/2026 (giờ Việt Nam +07:00)
-        const TARGET_TIMESTAMP = new Date("2026-12-13T09:30:00+07:00").getTime();
-        let isUnlocked = false;
-
-        function updateTimer() {
-            const now = Date.now();
-            const diff = TARGET_TIMESTAMP - now;
-
-            if (diff <= 0) {
-                isUnlocked = true;
-                document.getElementById('update-notice').style.display = 'none';
-                document.getElementById('version-label').innerHTML = '<strong>Latest Version:</strong> v0.1.49';
-            } else {
-                isUnlocked = false;
-                const days = Math.floor(diff / (1000 * 60 * 60 * 24));
-                const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
-                const minutes = Math.floor((diff / 1000 / 60) % 60);
-                const seconds = Math.floor((diff / 1000) % 60);
-
-                const formatted =
-                    days + "d " +
-                    String(hours).padStart(2, '0') + ":" +
-                    String(minutes).padStart(2, '0') + ":" +
-                    String(seconds).padStart(2, '0');
-
-                document.getElementById('timer').innerText = formatted;
-            }
-        }
-
-        function handleDownloadClick() {
-            if (isUnlocked) {
-                document.getElementById('version-modal').style.display = 'flex';
-            } else {
-                window.location.href = "https://download1349.mediafire.com/yrsmhrcfnvzgXRDKqjDo9Kz7aeHVfeKs-4tzaDSgyopBF58MZUvgJFamOzQAkHaDudrqd8kO4fx01NoG3KBhjU4KXtmj-HbRQB_65UfE0ZfXMJi5Ou8vLrPq0WCiBHkcqZ_p6TcM7_hXoO1wUyk83bDWIYkNJ4hInTQw_4ls3ogT0Vo/bl2ysaf7r6r495h/Mod+By+Sakura-chan+kawaii%282%29.zip";
-            }
-        }
-
-        function closeModal() {
-            document.getElementById('version-modal').style.display = 'none';
-        }
-
-        setInterval(updateTimer, 1000);
-        updateTimer();
-    </script>
-
-</body>
-</html>
