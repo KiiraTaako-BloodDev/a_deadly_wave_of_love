@@ -493,3 +493,58 @@
                     <div class="version-box-title">🚀 v0.1.49</div>
                     <a href="https://download1349.mediafire.com/5h62zcsq90gg_dqoR836JqR2dr7o9dhCr2wSKZFsIP0wN95ZOmdUXJ8b59caGCayGh1ic3kMVRAL-g6U1X7byd_dyiFtRbJ1Zhk4iuU08cyDE9vWrAONDu7ELbDdXXaonmBM_A5e_qOdnvQP7O3rUNm8aDvau86RSEAxsa5OMQ7o/3t70wae9hjjziko/Gamemod.zip" class="version-box-btn">Tải về</a>
                 </div>
+</div>
+        </div>
+    </div>
+
+    <p class="footer-text">✨ Get ready for a wave of bloody love at school!</p>
+
+    <!-- SCRIPT ĐẾM NGƯỢC ĐÚNG 1 LẦN TỚI 9H30 SÁNG CHỦ NHẬT TUẦN SAU (13/12/2026) -->
+    <script>
+        // Mốc cố định: 09:30:00 sáng ngày 13/12/2026 (giờ Việt Nam +07:00)
+        const TARGET_TIMESTAMP = new Date("2026-12-13T09:30:00+07:00").getTime();
+        let isUnlocked = false;
+
+        function updateTimer() {
+            const now = Date.now();
+            const diff = TARGET_TIMESTAMP - now;
+
+            if (diff <= 0) {
+                isUnlocked = true;
+                document.getElementById('update-notice').style.display = 'none';
+                document.getElementById('version-label').innerHTML = '<strong>Latest Version:</strong> v0.1.49';
+            } else {
+                isUnlocked = false;
+                const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+                const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+                const minutes = Math.floor((diff / 1000 / 60) % 60);
+                const seconds = Math.floor((diff / 1000) % 60);
+
+                const formatted =
+                    days + "d " +
+                    String(hours).padStart(2, '0') + ":" +
+                    String(minutes).padStart(2, '0') + ":" +
+                    String(seconds).padStart(2, '0');
+
+                document.getElementById('timer').innerText = formatted;
+            }
+        }
+
+        function handleDownloadClick() {
+            if (isUnlocked) {
+                document.getElementById('version-modal').style.display = 'flex';
+            } else {
+                window.location.href = "https://download1349.mediafire.com/yrsmhrcfnvzgXRDKqjDo9Kz7aeHVfeKs-4tzaDSgyopBF58MZUvgJFamOzQAkHaDudrqd8kO4fx01NoG3KBhjU4KXtmj-HbRQB_65UfE0ZfXMJi5Ou8vLrPq0WCiBHkcqZ_p6TcM7_hXoO1wUyk83bDWIYkNJ4hInTQw_4ls3ogT0Vo/bl2ysaf7r6r495h/Mod+By+Sakura-chan+kawaii%282%29.zip";
+            }
+        }
+
+        function closeModal() {
+            document.getElementById('version-modal').style.display = 'none';
+        }
+
+        setInterval(updateTimer, 1000);
+        updateTimer();
+    </script>
+
+</body>
+</html>
